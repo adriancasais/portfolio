@@ -1,0 +1,300 @@
+
+        /* --- BSCS COLOR PALETTE (Norzagaray College Theme) --- */
+        :root {
+            --primary-blue: #004aad;     /* Royal Blue */
+            --dark-blue: #001f44;        /* Deep Blue bg */
+            --accent-gold: #ffcc00;      /* Glowing Gold */
+            --text-white: #f0f0f0;
+            --glass-bg: rgba(255, 255, 255, 0.05); /* Modern Glass Effect */
+            --border-glow: 1px solid rgba(255, 204, 0, 0.3);
+        }
+
+        /* --- GLOBAL RESET --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle at top right, #003366, #000c1f);
+            color: var(--text-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            position: fixed;
+            width: 100%;
+            background: rgba(0, 12, 31, 0.95);
+            border-bottom: 2px solid var(--accent-gold);
+            z-index: 1000;
+            transition: 0.3s;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--accent-gold);
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--text-white);
+            font-weight: 600;
+            transition: 0.3s;
+            font-size: 1rem;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        /* --- HEADER / HERO SECTION --- */
+        header {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(0,12,31,0.8), #000c1f), url('campus-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            padding: 0 20px; /* Padding para hindi dikit sa gilid sa mobile */
+        }
+
+        .hero-content {
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        /* Responsive Text Sizes using 'clamp' or simple media queries later */
+        header h1 {
+            font-size: 3.5rem;
+            margin: 10px 0;
+            line-height: 1.2;
+        }
+
+        .highlight {
+            color: var(--primary-blue);
+            text-shadow: 0 0 10px var(--accent-gold);
+            -webkit-text-stroke: 1px var(--accent-gold);
+        }
+
+        .school-info {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+            color: #ddd;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent-gold);
+            color: var(--dark-blue);
+            text-decoration: none;
+            font-weight: 800;
+            border-radius: 30px;
+            transition: 0.3s;
+            margin: 10px;
+        }
+
+        .btn:hover {
+            background: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 0 20px rgba(255, 204, 0, 0.6);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--accent-gold);
+            color: var(--accent-gold);
+        }
+
+        .btn-outline:hover {
+            background: var(--accent-gold);
+            color: var(--dark-blue);
+        }
+
+        /* --- SECTIONS --- */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 80px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: var(--accent-gold);
+            text-align: center;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+        }
+
+        /* --- ABOUT ME --- */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap; /* Ito ang nagpapababa sa image pag mobile */
+            justify-content: center;
+        }
+
+        .profile-pic {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary-blue);
+            box-shadow: 0 0 30px rgba(0, 74, 173, 0.5);
+        }
+
+        .text-box h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        /* --- SKILLS --- */
+        .skills-container {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .skill-card {
+            background: var(--glass-bg);
+            border: var(--border-glow);
+            padding: 20px;
+            border-radius: 15px;
+            width: 200px;
+            text-align: center;
+            /* Flex grow para pumuno sa space sa mobile */
+            flex-grow: 1; 
+            max-width: 300px;
+        }
+
+        /* --- PROJECTS --- */
+        .projects-grid {
+            display: grid;
+            /* Auto-fit makes it responsive automatically */
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        article {
+            background: #111;
+            border-radius: 15px;
+            border: 1px solid #333;
+            transition: 0.3s;
+            overflow: hidden;
+        }
+
+        article:hover {
+            border-color: var(--accent-gold);
+            transform: scale(1.02);
+        }
+
+        .project-info {
+            padding: 20px;
+        }
+
+        /* --- CONTACT --- */
+        .contact-box {
+            text-align: center;
+            background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+            padding: 40px;
+            border-radius: 20px;
+            word-wrap: break-word; /* Para hindi lumampas ang email sa mobile */
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        /* --- ANIMATIONS --- */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* =========================================
+           RESPONSIVE DESIGN (MEDIA QUERIES)
+           Ito ang solusyon para sa "Flexible" layout
+           ========================================= */
+        
+        /* Tablets & Mobile (Max Width 768px) */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column; /* Stack logo and links */
+                padding: 15px;
+            }
+
+            .nav-links {
+                margin-top: 15px;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links a {
+                margin: 5px 10px;
+                font-size: 0.9rem;
+            }
+
+            header h1 {
+                font-size: 2.5rem; /* Paliitin ang font */
+            }
+
+            .about-content {
+                text-align: center;
+                flex-direction: column; /* Image sa taas, text sa baba */
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+        }
+
+        /* Small Mobile Phones (Max Width 480px) */
+        @media (max-width: 480px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .school-info {
+                font-size: 0.9rem;
+            }
+
+            .btn {
+                width: 100%; /* Full width buttons sa phone */
+                margin: 5px 0;
+            }
+
+            .profile-pic {
+                width: 200px;
+                height: 200px;
+            }
+        }
+  
