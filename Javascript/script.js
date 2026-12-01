@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const typeText = byId('typeText');
-  if (typeText) typeText.textContent = 'Aspiring Web Designer & Developer';
+  if (typeText) typeText.textContent = 'Computer Science Student | Seeking IT Internship';
 
   // Keep mobile skill categories compact; native dialog provides focus trapping and Escape.
   const skillsPage = document.querySelector('.skills-page');
@@ -122,7 +122,8 @@ document.addEventListener('DOMContentLoaded', () => {
       heading.textContent = name;
       const count = document.createElement('span');
       count.className = 'skill-category-count';
-      count.textContent = `${card.querySelectorAll('.skill-item').length} skills · View details`;
+      const skillCount = card.querySelectorAll('.skill-item').length;
+      count.textContent = `${skillCount} ${skillCount === 1 ? 'skill' : 'skills'} · View details`;
       label.append(heading, count);
       const arrow = document.createElement('span');
       arrow.className = 'skill-category-arrow';
@@ -323,7 +324,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 15000);
     try {
-      const response = await fetch('https://formsubmit.co/ajax/marckadriancasais15@gmail.com', {
+      const response = await fetch('https://formsubmit.co/ajax/marckadrianm.casais08@gmail.com', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
         body: JSON.stringify(fields),
@@ -344,7 +345,7 @@ document.addEventListener('DOMContentLoaded', () => {
       status.classList.add('is-error');
       const subject = encodeURIComponent(`Portfolio inquiry from ${fields.name}`);
       const content = encodeURIComponent(`${fields.message}\n\nFrom: ${fields.name} (${fields.email})`);
-      byId('email-fallback-link').href = `mailto:marckadriancasais15@gmail.com?subject=${subject}&body=${content}`;
+      byId('email-fallback-link').href = `mailto:marckadrianm.casais08@gmail.com?subject=${subject}&body=${content}`;
       fallback.hidden = false;
     } finally {
       clearTimeout(timeout);
