@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Portfolio of Marck Adrian Casais">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Marck Adrian Casais — Web Developer & Designer.">
+    <link rel="icon" href="images/port.jpg" type="image/jpeg">
+    <title>Contact | Marck Adrian Casais</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="page-transition" id="pageTransition"></div>
+    <div class="bg-canvas" id="bgCanvas">
+      <div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <nav aria-label="Main navigation">
+        <a href="casais_marckadrian_portfolio.html" class="logo">MAC</a>
+        <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+    <div class="nav-links" id="navigation">
+            <a href="casais_marckadrian_portfolio.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="skills.html">Skills</a>
+            <a href="proj.html">Projects</a>
+            <a href="#interactive-features" class="nav-interactive-link">Interactive</a>
+            <a href="Cont.html" class="active">Contact</a>
+         <button id="globalThemeBtn" class="js-btn" type="button">☀ Light mode</button>
+</div>
+    </nav>
+
+    <section>
+        <div class="section-badge"><span class="dot"></span>Let's Connect</div>
+        <h2 class="page-heading">Get In <span>Touch</span></h2>
+        <a href="Adrian.pdf" class="contact-resume-link" download>Download my CV <span aria-hidden="true">↓</span></a>
+
+        <div class="contact-container">
+            <button class="contact-card" type="button" onclick="showAccess('email')">
+                <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                <h3>Email</h3>
+            </button>
+            <button class="contact-card" type="button" onclick="showAccess('phone')">
+                <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                <h3>Phone</h3>
+            </button>
+            <button class="contact-card" type="button" onclick="showAccess('social')">
+                <div class="icon-box"><i class="fa-brands fa-facebook"></i></div>
+                <h3>Social</h3>
+            </button>
+            <button class="contact-card" type="button" onclick="showAccess('linkedin')">
+                <div class="icon-box"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></div>
+                <h3>LinkedIn</h3>
+            </button>
+            <button class="contact-card" type="button" onclick="showAccess('github')">
+                <div class="icon-box"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+                <h3>GitHub</h3>
+            </button>
+            <button class="contact-card" type="button" onclick="showAccess('location')">
+                <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                <h3>Location</h3>
+            </button>
+        </div>
+
+        <div id="quick-access">
+            <p id="placeholder-text" style="color:var(--text-gray);font-size:0.95rem;">Click a card above to view details</p>
+            <div id="email-content" class="access-content">
+                <p>Official Email</p>
+                <h3 id="official-email">marckadriancasais15@gmail.com</h3>
+                <p class="email-description">Choose how you'd like to send me a message.</p>
+                <div class="email-actions">
+                    <a href="mailto:marckadriancasais15@gmail.com" class="btn-action">Open email app <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=marckadriancasais15%40gmail.com" class="btn-action email-action-secondary" target="_blank" rel="noopener noreferrer">Open Gmail <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+                    <button id="copy-email" type="button" class="btn-action email-action-secondary">Copy email <i class="fa-solid fa-copy" aria-hidden="true"></i></button>
+                </div>
+                <p id="copy-email-status" class="email-copy-status" role="status" aria-live="polite"></p>
+            </div>
+            <div id="phone-content" class="access-content">
+                <p>Mobile Number</p>
+                <h3 id="phone-num">0907-500-1533</h3>
+                <div class="email-actions">
+                    <a href="tel:09075001533" class="btn-action">Call number <i class="fa-solid fa-phone" aria-hidden="true"></i></a>
+                    <button onclick="copyPhone()" class="btn-action email-action-secondary" type="button">Copy number <i class="fa-solid fa-copy" aria-hidden="true"></i></button>
+                </div>
+                <p id="copy-phone-status" class="email-copy-status" role="status" aria-live="polite"></p>
+            </div>
+            <div id="social-content" class="access-content">
+                <img src="images/facebook.jpg" alt="FB Profile">
+                <p>Facebook Profile</p>
+                <h3>Marck Adrian Casais</h3>
+                <a href="https://www.facebook.com/M4rckTzy" target="_blank" rel="noopener noreferrer" class="btn-action">Visit Profile <i class="fa-brands fa-facebook-messenger"></i></a>
+            </div>
+            <div id="linkedin-content" class="access-content">
+                <p>LinkedIn Profile</p>
+                <h3>Marck Adrian Casais</h3>
+                <a href="https://www.linkedin.com/in/marck-adrian-casais-929956436/" target="_blank" rel="noopener noreferrer" class="btn-action">Visit LinkedIn <i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+            </div>
+            <div id="github-content" class="access-content">
+                <p>GitHub Profile</p>
+                <h3>adriancasais</h3>
+                <a href="https://github.com/adriancasais" target="_blank" rel="noopener noreferrer" class="btn-action">Visit GitHub <i class="fa-brands fa-github" aria-hidden="true"></i></a>
+            </div>
+            <div id="location-content" class="access-content">
+                <p>Current Address</p>
+                <h3>Norzagaray, Bulacan, PH</h3>
+                <a href="https://maps.app.goo.gl/iVyYXZunq41HdF3M6" target="_blank" rel="noopener noreferrer" class="btn-action">Open in Google Maps <i class="fa-solid fa-map-location-dot"></i></a>
+            </div>
+        </div>
+
+        <div class="form-container">
+            <h3>✉ Direct Message</h3>
+            <p id="form-status" class="form-status" role="status" aria-live="polite" hidden></p>
+            <p id="email-fallback" class="form-hint" hidden>Having trouble? <a id="email-fallback-link" href="mailto:marckadriancasais15@gmail.com">Open your email app with this message</a>.</p>
+            <form id="contact-form" action="https://formsubmit.co/marckadriancasais15@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="New message from your portfolio">
+                <input type="hidden" name="_template" value="table">
+                <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+                <div class="form-group">
+                    <label for="contact-name">Your Name</label>
+                    <input id="contact-name" type="text" name="name" class="form-control" placeholder="Your name" autocomplete="name" maxlength="100" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">Your Email</label>
+                    <input id="contact-email" type="email" name="email" class="form-control" placeholder="example@email.com" autocomplete="email" maxlength="254" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" class="form-control" rows="5" placeholder="Let's work together!" maxlength="5000" required></textarea>
+                </div>
+                <button type="submit" id="submit-btn" class="btn-send">Send message →</button>
+                <p class="form-hint">Your message will be sent to my email using FormSubmit.</p>
+            </form>
+        </div>
+    </section>
+
+    <footer><p>&copy; 2026 Marck Adrian Casais | BSCS – Norzagaray College</p></footer>
+
+    
+    <script src="Javascript/interactive-lab.js"></script>
+    <script src="Javascript/script.js"></script>
+</body>
+</html>

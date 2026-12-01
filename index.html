@@ -1,123 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Marck Adrian Casais - BSCS Student">
-    <meta name="author" content="Marck Adrian Casais">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Welcome to the portfolio of Marck Adrian Casais — Aspiring Web Designer & Developer." />
+    <meta name="author" content="Marck Adrian Casais" />
+    <link rel="icon" href="images/port.jpg" type="image/jpeg" />
+    <title>Marck Adrian Casais | Portfolio</title>
 
-    <title>Marck Adrian Casais | BSCS Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+
     
-    <link rel="icon" href="port.jpg" type="image/jpeg">
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="casais.css">
+      <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+  <body>
 
-    <nav>
-        <div class="logo">RAM. </div>
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
-    </nav>
+    <!-- Page transition overlay -->
+    <div class="page-transition" id="pageTransition"></div>
 
-    <header id="home">
-        <div class="hero-content">
-            <p style="color:var(--accent-gold); letter-spacing: 3px;">FUTURE DEVELOPER</p>
-            <h1>Marck Adrian <span class="highlight">Casais</span></h1>
-            <p class="school-info">BSCS 3RD YEAR • NORZAGARAY COLLEGE</p>
-            
-            <a href="#contact" class="btn">Hire Me</a>
-            <a href="Adrian.pdf" class="btn btn-outline" download>Download CV</a>
-        </div>
-    </header>
-
-    <div class="container">
-        
-        <section id="about">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <img src="port.jpg" class="profile-pic" alt="Marck Adrian Casais">
-                
-                <div class="text-box">
-                    <h3>Hello! I'm Marck Adrian.</h3>
-                    <p>
-                        I am a <strong>20-year-old</strong> aspiring software engineer currently studying as a
-                        <strong>3rd Year BSCS Student</strong> at <strong>Norzagaray College</strong>.
-                    </p>
-                    <br>
-                    <p>
-                        Passionate ako sa pag-solve ng mga complex problems gamit ang technology. 
-                        Nagfo-focus ako ngayon sa <em>Web Development</em> at <em>Database Systems</em>.
-                        Ang goal ko ay makagawa ng mga system na makakatulong sa ating community.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills">
-            <h2>Technical Skills</h2>
-            <div class="skills-container">
-                <div class="skill-card">
-                    <h3>Frontend</h3>
-                    <p>HTML, CSS, JavaScript</p>
-                </div>
-                <div class="skill-card">
-                    <h3>Backend</h3>
-                    <p>Java, MySQL </p>
-                </div>
-                <div class="skill-card">
-                    <h3>Design</h3>
-                    <p>Figma, Canva</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects">
-            <h2>My Projects</h2>
-            <div class="projects-grid">
-                <article>
-                    <img src="Library.png" alt="School System" style="width:100%; height:200px; object-fit:cover; background:#333;">
-                    <div class="project-info">
-                        <h3>Library Management System</h3>
-                        <p>A database project utilizing MySQL and Java to automate library operations and manage book and member records efficiently.</p>
-                    </div>
-                </article>
-
-                <article>
-                    <img src="Quiz.png" alt="Portfolio UI" style="width:100%; height:200px; object-fit:cover; background:#333;">
-                    <div class="project-info">
-                        <h3>LearNova</h3>
-                        <p>A modern, responsive Quiz Management System utilizing CSS animations and glassmorphism to provide an engaging, frosted-glass interface for real-time assessments and interactive learning.</p>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-<section id="contact">
-    <h2>Contact Me</h2>
-    <div class="contact-box">
-        <p>Let's work together! Mag-send lang ng message.</p>
-        
-    <h3 style="margin: 20px 0; word-break: break-all;">
-    <a href="mailto:marckadriancasais15@gmail.com" style="color: var(--accent-gold); text-decoration: none;">
-        marckadriancasais15@gmail.com
-    </a>
-</h3>
-
-        
-        <p>Facebook: <a href="https://www.facebook.com/M4rckTzy" style="color: #fff;">Marck Adrian Casais</a></p>
+    <!-- ===== ANIMATED BACKGROUND ===== -->
+    <div class="bg-canvas" id="bgCanvas">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
     </div>
-</section>
 
-    <footer>
-        <p>© 2026 Marck Adrian Casais | BSCS - Norzagaray College</p>
-    </footer>
 
+
+    <!-- ===== MAIN LANDING CONTENT ===== -->
+    <main class="landing" role="main">
+
+      <!-- Badge -->
+      <div class="top-badge">
+        <span class="dot"></span>
+        Portfolio 2026
+      </div>
+
+      <!-- Name -->
+      <h1 class="hero-name">
+        <span class="first">Marck Adrian</span>
+        <span class="last" data-text="Casais">Casais</span>
+      </h1>
+
+      <!-- Typewriter subtitle -->
+      <p class="hero-subtitle" id="subtitle">
+        <span id="typeText"></span><span class="typewriter-cursor"></span>
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="cta-group">
+        <a href="casais_marckadrian_portfolio.html" class="btn-enter" id="enterBtn">
+          Enter Portfolio
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+      </div>
+    </main>
+
+    
+      <script src="Javascript/script.js"></script>
 </body>
 </html>

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="author" content="Portfolio of Marck Adrian Casais" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Home page of Marck Adrian Casais — Aspiring Web Designer & Developer." />
+  <link rel="icon" href="images/port.jpg" type="image/jpeg" />
+  <title>Home | Marck Adrian Casais</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="page-transition" id="pageTransition"></div>
+
+  <div class="bg-canvas" id="bgCanvas">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <nav aria-label="Main navigation">
+    <a href="casais_marckadrian_portfolio.html" class="logo">MAC</a>
+    <button class="hamburger" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span><span></span></button>
+    <div class="nav-links" id="navigation">
+      <a href="casais_marckadrian_portfolio.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="proj.html">Projects</a>
+      <a href="#interactive-features" class="nav-interactive-link">Interactive</a>
+      <a href="Cont.html">Contact</a>
+     <button id="globalThemeBtn" class="js-btn" type="button">☀ Light mode</button>
+</div>
+  </nav>
+
+  <main>
+
+    <div class="section-badge">
+      <span class="dot"></span>
+      A little bit about me
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-content-left">
+        <p class="greeting">Hi there, I'm</p>
+        <h1 id="main-title">Marck Adrian <span class="name-highlight">Casais</span></h1>
+        <p class="role-subtitle">Aspiring Web Designer &amp; Developer</p>
+        <h2 class="hero-intro-label">A student with a love for creating</h2>
+        <p class="hero-description">
+          I'm a Computer Science student at Norzagaray College who enjoys turning
+          ideas into websites and applications. I like figuring out how things work,
+          solving problems, and making technology easier for people to use.
+        </p>
+        <p class="hero-description" style="margin-bottom:0;">
+          Projects like <strong class="highlight-text">NEXUS</strong>,
+          <strong class="highlight-text">LearNova</strong>, and
+          <strong class="highlight-text">EDUkalEDAD</strong> have helped me learn by doing.
+          When I'm away from my code, you'll probably find me enjoying comedy videos
+          and relatable programmer memes.
+        </p>
+
+        <div class="hero-actions"><a href="proj.html" class="hero-primary">Explore my work <span aria-hidden="true">↗</span></a><a href="Cont.html" class="hero-secondary">Let’s talk <span aria-hidden="true">→</span></a></div>
+        <div class="stats-row">
+          <div class="stat-pill">
+            <span class="num">3+</span>
+            <span class="lbl">Years of Study</span>
+          </div>
+          <div class="stat-pill">
+            <span class="num">2+</span>
+            <span class="lbl">Projects Done</span>
+          </div>
+          <div class="stat-pill">
+            <span class="num">6+</span>
+            <span class="lbl">Tech Skills</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-right">
+        <div class="image-frame">
+          <img src="images/port2.png" alt="Marck Adrian Casais" />
+        </div>
+        <p class="portrait-caption"><span class="portrait-caption-dot" aria-hidden="true"></span> CS student <span aria-hidden="true">·</span> Norzagaray, Bulacan</p>
+      </div>
+    </div>
+
+    <section class="services-section" id="servicesSection">
+      <p class="section-label">My Services</p>
+      <h2 class="section-title">What I Do</h2>
+      <div class="summary-grid">
+        <div class="summary-card">
+          <div class="card-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="5" width="24" height="21" rx="3" />
+              <path d="M4 11h24M8 8h.01M11 8h.01M14 8h.01M9 16h7M9 20h4M19 17l4 4-2 1-1 3-2-7z" />
+            </svg>
+          </div>
+          <h3 class="card-title">Website Design</h3>
+          <p class="card-desc">Creating modern, responsive interfaces using HTML, CSS, and modern design principles
+            tailored to user experience.</p>
+          <a href="proj.html" class="btn-small">View Projects →</a>
+        </div>
+        <div class="summary-card">
+          <div class="card-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="6" y="4" width="20" height="24" rx="4" />
+              <path d="M12 13l-3 3 3 3M20 13l3 3-3 3M17 12l-2 8M14 24h4" />
+            </svg>
+          </div>
+          <h3 class="card-title">App Development</h3>
+          <p class="card-desc">Developing functional logic and database-driven systems like LearNova and Project NEXUS
+            with clean architecture.</p>
+          <a href="proj.html" class="btn-small">View Projects →</a>
+        </div>
+        <div class="summary-card">
+          <div class="card-icon-wrap" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="13" cy="8" rx="8" ry="3.5" />
+              <path d="M5 8v7c0 1.9 3.6 3.5 8 3.5M5 15v6c0 1.9 3.6 3.5 8 3.5M21 8v5M23 15l5 2v4c0 3-2.2 5.3-5 6.5-2.8-1.2-5-3.5-5-6.5v-4l5-2zM21 21l1.5 1.5 3-3" />
+            </svg>
+          </div>
+          <h3 class="card-title">Backend Systems</h3>
+          <p class="card-desc">Efficient data management using PHP, MySQL, and Java for secure-by-design, resilient
+            applications.</p>
+          <a href="about.html" class="btn-small">Learn More →</a>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Marck Adrian Casais. All Rights Reserved.</p>
+  </footer>
+
+
+
+  
+    <script src="Javascript/interactive-lab.js"></script>
+    <script src="Javascript/script.js"></script>
+
+
+
+</body>
+
+</html>
